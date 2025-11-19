@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اللوح المحفوظ | المقرأة الرقمية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              emerald: {
+                900: '#022C22',
+                800: '#064E3B',
+                700: '#047857',
+                50: '#ECFDF5',
+              },
+              gold: {
+                600: '#B45309',
+                500: '#D4AF37', // Antique Gold
+                400: '#FBBF24',
+                100: '#FEF3C7',
+              },
+              cream: {
+                DEFAULT: '#FDFBF7', // Old Paper
+                dark: '#F5F2EB',
+              }
+            },
+            fontFamily: {
+              amiri: ['Amiri', 'serif'],
+              quran: ['Scheherazade New', 'serif'],
+            },
+            backgroundImage: {
+              'islamic-pattern': "url('https://www.transparenttextures.com/patterns/arabesque.png')",
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        background-color: #FDFBF7;
+        font-family: 'Amiri', serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #D4AF37;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #b5952f;
+      }
+      
+      /* Pattern Overlay Class */
+      .bg-pattern {
+        background-color: #FDFBF7;
+        background-image: radial-gradient(#064E3B 0.5px, transparent 0.5px), radial-gradient(#064E3B 0.5px, #FDFBF7 0.5px);
+        background-size: 20px 20px;
+        background-position: 0 0, 10px 10px;
+      }
+
+      .text-shadow {
+        text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+      }
+      
+      /* Smooth fading for memorization */
+      .blur-transition {
+        transition: filter 0.5s ease, opacity 0.5s ease;
+      }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/client": "https://aistudiocdn.com/react-dom@^19.2.0/client",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+  </head>
+  <body class="bg-cream text-emerald-900 min-h-screen">
+    <div id="root"></div>
+  </body>
+</html>
